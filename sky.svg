@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 136" preserveAspectRatio="none">
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#beb6ff"/><stop offset="1" stop-color="#ffe0ce"/></linearGradient><pattern id="cable" width="12" height="114" patternUnits="userSpaceOnUse"><path d="M1 0v114" stroke="#635598" stroke-width="1"/></pattern></defs>
+<path fill="url(#s)" d="M0 0h820v136H0z"/><circle cx="608" cy="61" r="40" fill="#fff3b8"/>
+<path fill="#fff" opacity=".56" d="M65 46q6-9 19-7 14-25 39-6 22-5 34 13zm300 19q10-10 23-9 18-17 35 1 18-2 25 8zm305-29q10-8 19-6 16-22 39-6 20 1 25 12z"/>
+<path fill="#ad95d7" d="M0 73Q67 42 169 89T350 97T590 103T820 67V136H0Z"/>
+<path fill="#887abe" d="M0 97l54-12 42 11 45-18 55 4 30 17 42-8 77 19 80-6 35 10 100-10 81 11 66-14 113-23v58H0z"/>
+<path fill="#7567a6" d="M120 116V90h25v-9h18v14h16V77h11V56h10v-9h4v9h9v41h11V79h15l12-48 12 61h10V65q8-28 16 0v30h8V81h13v17h13v-9h21v18h30v12z"/>
+<path fill="#766dbc" d="M0 114H820V136H0z"/><path stroke="#d3bbff" stroke-width="2" d="M200 120h218m-160 6h92m177-6h116m-93 5h80m-45 5h31"/>
+<path fill="url(#cable)" stroke="#504080" stroke-width="2" d="M304 107Q440 98 485 29Q591 163 722 4Q754 57 820 62V89L304 108Z"/>
+<path stroke="#40346b" stroke-width="5" fill="none" d="M300 108L820 88M481 116V22m9 95V22m-9 14h9m-9 14h9m-9 15h9m-9 16h9M714 119V0m16 119V0m-16 15h16m-16 21h16m-16 21h16m-16 21h16"/>
+<path fill="#40346b" d="M0 79Q66 71 139 108Q195 98 256 126L330 136H0ZM623 136Q658 119 694 117L761 98L820 76V136Z"/>
+<path d="M343 32q5-4 9 2 4-8 10-7m-36 15q5-4 9 2 4-8 10-7m62 6q5-4 9 2 4-8 10-7" stroke="#40346b" stroke-width="1.7" fill="none"/></svg>
